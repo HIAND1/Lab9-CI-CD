@@ -7,4 +7,4 @@ app = Flask(__name__)
 def health():
     return {"status": "ok"}
 
-# www
+# CI check
